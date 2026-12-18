@@ -1,0 +1,5 @@
+{
+  "devDependencies": {
+    "cypress": "^16.6.0"
+  }
+}
